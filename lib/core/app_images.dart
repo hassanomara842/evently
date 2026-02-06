@@ -1,0 +1,29 @@
+class AppImages {
+  static const String _basePath = 'assets/';
+  static const String groupBlack1 = '${_basePath}group_black1.png';
+  static const String groupBlack2 = '${_basePath}group_black2.png';
+  static const String groupBlack3 = '${_basePath}group_black3.png';
+  static const String groupBlack4 = '${_basePath}group_black4.png';
+  static const String groupWhite1 = '${_basePath}group_white1.png';
+  static const String groupWhite2 = '${_basePath}group_white2.png';
+  static const String groupWhite3 = '${_basePath}group_white3.png';
+  static const String groupWhite4 = '${_basePath}group_white4.png';
+  static const String forgetScreen = '${_basePath}forget_screen.png';
+  static const String forgetScreenBlack = '${_basePath}forget_screen_black.png';
+  static const String splashThemeDark = '${_basePath}Splash_theme_dark.png';
+  static const String splashThemeWhite = '${_basePath}Splash_theme_white.png';
+  static const String eventlyBlueWhiteLogo = '${_basePath}evently_blue_white_logo.png';
+  static const String eventlyBlackWhiteLogo = '${_basePath}evently_black_white_logo.png';
+  static const String googleIcon = '${_basePath}google.png';
+  static const String profile = '${_basePath}profile.jpg';
+  static const String birthdayDark = '${_basePath}birthday_dark_theme.png';
+  static const String birthdayWhite = '${_basePath}birthday_white_theme.png';
+  static const String meetingDark = '${_basePath}Meeting_dark_theme.png';
+  static const String meetingWhite = '${_basePath}Meeting_white_theme.png';
+  static const String exhibitionDark = '${_basePath}Exhibition_dark_theme.png';
+  static const String exhibitionWhite = '${_basePath}Exhibition_white_theme.png';
+  static const String sportDark = '${_basePath}Sport_dark_theme.png';
+  static const String sportWhite = '${_basePath}Sport_white_theme.png';
+  static const String bookClubDark = '${_basePath}book_club_dark_theme.png';
+  static const String bookClubWhite = '${_basePath}book_club_white_theme.png';
+}
